@@ -1,6 +1,6 @@
 cask "authsia" do
-  version "1.8.8"
-  sha256 "4e74574b2699ff5f73f113a01019cd4f5d3658c8235bb2cb018680ddbe397077"
+  version "1.8.9"
+  sha256 "0118819525a79dccdc290924e92e7ab92fc0019406cb871313a1e8b1dabe3ef6"
 
   url "https://authsia.clarionstack.com/Authsia/Authsia-#{version}.dmg?source=homebrew"
   name "Authsia"
