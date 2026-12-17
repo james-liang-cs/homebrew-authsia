@@ -1,8 +1,8 @@
 cask "authsia" do
   version "1.8.11"
-  sha256 "cd4f3161533b74d2c6c71338e9c29e85483dd957ca3736b46d0bf223ea75eb8c"
+  sha256 "615e5f0efe1f8eb40cc6c03bcbd93a7c7d4753d6ac7eda720dfb01cefd056f5c"
 
-  url "https://authsia.clarionstack.com/Authsia/Authsia-#{version}.dmg?source=homebrew"
+  url "https://authsia.clarionstack.com/Authsia/Authsia-#{version}.dmg?v=615e5f0efe1f8eb40cc6c03bcbd93a7c7d4753d6ac7eda720dfb01cefd056f5c&source=homebrew"
   name "Authsia"
   desc "Local-first secret manager with a CLI, agent JIT approvals, and 2FA"
   homepage "https://authsia.clarionstack.com/"
